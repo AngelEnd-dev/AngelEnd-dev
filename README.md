@@ -53,38 +53,38 @@ Technology and games inspire me to keep building, improving, and exploring new p
       <a href="https://github.com/AngelEnd-dev/fitpulse-api.git">Ver repositório →</a>
     </td>
     <td width="50%"  valign="top">
-      <h3> Sakura Card</h3>
-      <p>A web-based card registration system inspired by the Cardcaptor Sakura universe.</p>
-      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/status-conclu%C3%ADdo-28a745"/></p>
-      <a href="https://github.com/AngelEnd-dev/SakuraCard.git">Ver repositório →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%"  valign="top">
       <h3> Controle Patrimonial </h3>
       <p>A system for asset management focused on organization, tracking, and internal control of a company's resources.</p>
       <p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/status-conclu%C3%ADdo-28a745"/></p>
       <a href="https://github.com/DiggoSants/Controle-Patrimonial.git">Ver repositório →</a>
     </td>
-   <td width="50%"  valign="top">
+  </tr>
+  <tr>
+    <td width="50%"  valign="top">
       <h3> SECTEC </h3>
       <p>SECTEC is a school science fair project management system, handling project workflow, role-based access control, deadlines, evaluations, and audit logs.</p>
       <p><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange"/></p>
       <a href="https://github.com/Alewesley-Sousa/SECTEC.git">Ver repositório →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%"  valign="top">
       <h3> Noru </h3>
       <p>Gamified career platform for young job-seekers, with an AI guide character and a journey through skills, courses, and companies.</p>
       <p><img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange"/></p>
       <a href="https://github.com/Morkis-s/AVA.git">Ver repositório →</a>
     </td>
-   <td width="50%"  valign="top">
-      <h3> Vitrine SECTEC </h3>
-      <p>Showcase site for SECTEC projects.</p>
-      <p><img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange"/></p>
-      <a href="https://github.com/AngelEnd-dev/Projetos_SECTEC.git">Ver repositório →</a>
+  </tr>
+  <tr>
+    <td width="50%"  valign="top">
+      <h3> Caixa da Feirinha </h3>
+      <p>Android app to manage sales, stock, and expenses for a geek fair stall, built to make the day-to-day of the event simple and organized.</p>
+      <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white"/> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white"/> <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange"/></p>
+      <a href="https://github.com/AngelEnd-dev/CaixaDaFeira.git">Ver repositório →</a>
+    </td>
+    <td width="50%"  valign="top">
+      <h3> App de Faturas </h3>
+      <p>Android app for querying invoices, with search, list, and detail screens, connected to a Node/Express API.</p>
+      <p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/status-conclu%C3%ADdo-28a745"/></p>
+      <a href="https://github.com/AngelEnd-dev/ProjetoFatura.git">Ver repositório →</a>
     </td>
   </tr>
 </table>
