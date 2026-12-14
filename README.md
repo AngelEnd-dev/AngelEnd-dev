@@ -1,18 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7B2FBE&height=200&section=header&text=Livia&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Front-end+Developer&descAlignY=60&descSize=20&descColor=cc99ff&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7B2FBE&height=200&section=header&text=Livia&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Web+and+Mobile+Developer&descAlignY=60&descSize=20&descColor=cc99ff&animation=fadeIn"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=CC99FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Livia+Karoliny;Front-end+Developer;Passionate+about+technology+and+games;Always+learning+and+growing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=CC99FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Livia+Karoliny;Web+and+Mobile+Developer;Passionate+about+technology+and+games;Always+learning+and+growing" alt="Typing SVG" />
 </div>
 
 <br/>
 
 ## About Me
 
-Hello! I'm Livia Karoliny, a front-end developer. I love programming and games, and I'm always looking to learn and improve.
-I enjoy turning ideas into real projects, and I'm always learning more about programming, design, and user experience.
-Technology and games inspire me to keep building, improving, and exploring new possibilities.
+Hello, I'm Livia Karoliny, a Web and Mobile developer, currently focused on mobile. I love programming, and seeing the results of my projects come to life is indescribable.
+I'm also passionate about game development, and I plan to create my own game one day.
 
 ## Technologies and Tools
 
@@ -45,7 +44,7 @@ Technology and games inspire me to keep building, improving, and exploring new p
 
 <div align="center">
 <table border="1" cellspacing="0" cellpadding="15">
-  <tr>
+      <tr>
     <td width="50%"  valign="top">
       <h3> Fitpulse </h3>
       <p>FitPulse is a gym management system built with Laravel to manage members, instructors, and gym operations in a centralized platform.</p>
@@ -70,7 +69,7 @@ Technology and games inspire me to keep building, improving, and exploring new p
       <h3> Noru </h3>
       <p>Gamified career platform for young job-seekers, with an AI guide character and a journey through skills, courses, and companies.</p>
       <p><img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange"/></p>
-      <a href="https://github.com/Morkis-s/AVA.git">Ver repositório →</a>
+      <a href="https://noru-aplication.netlify.app/">Ver site no ar →</a> &nbsp;|&nbsp; <a href="https://github.com/Morkis-s/AVA.git">Ver repositório →</a>
     </td>
   </tr>
   <tr>
@@ -94,7 +93,7 @@ Technology and games inspire me to keep building, improving, and exploring new p
 ## Get in Touch
 
 <div align="center">
-  <p>I'm always open to connecting, learning and sharing ideas about technology, front-end development and creative projects.</p>
+  <p>I'm always open to connecting, learning and sharing ideas about technology, web and mobile development and creative projects.</p>
 </div>
 
 <div align="center">
